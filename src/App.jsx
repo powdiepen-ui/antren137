@@ -37,7 +37,7 @@ import PageNotFound from "./pages/404/PageNotFound";
 function App() {
   // Personal details for the user
   const personalDetails = {
-    name: "Michael Yeates",
+    name: "Rice Tran",
     location: "United Kingdom",
     email: "michael-yeates@outlook.com",
     brand:
